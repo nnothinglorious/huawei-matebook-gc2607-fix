@@ -19,3 +19,6 @@ sudo reboot
 ## Maintenance
 - Manual rebuild: `sudo fix-cam && sudo reboot`
 - Uninstall: `sudo ./uninstall.sh`
+
+## Credits
+- Original GC2607 V4L2 sensor driver: [sammy2142/gc2607-v4l2-driver](https://github.com)
