@@ -59,6 +59,8 @@ ExecStart=/bin/bash -c "modprobe -r hid_multitouch i2c_hid_acpi 2>/dev/null || t
 [Install]
 WantedBy=multi-user.target\n' > /etc/systemd/system/touchpad-fix.service
 
+printf 'SUBSYSTEM=="video4linux", KERNELS=="0000:00:05.0", TAG-="uaccess", OWNER="root", GROUP="root", MODE="0600", ENV{ID_V4L_CAPABILITIES}="", ENV{ID_V4L_PRODUCT}=""\n' > /etc/udev/rules.d/90-hide-ipu6-v4l2.rules
+udevadm control --reload-rules || true
 systemctl daemon-reload
 systemctl enable gc2607-camera.service touchpad-fix.service
 echo "Done! Run: sudo reboot"
