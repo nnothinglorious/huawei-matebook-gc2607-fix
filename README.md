@@ -33,3 +33,7 @@ Automated DKMS kernel module, TLS-PSK provisioning, and patched `libfprint` (SIG
 
 * **Uninstall:** `sudo ./uninstall-fingerprint.sh`
 * **Credits:** [Void755/gxfpmoc](https://github.com)
+
+### Fingerprint Notes (GXFP5130 / FW GF_GCC_EC_20069)
+* Reboot after running `install-fingerprint.sh` before running `fprintd-enroll`.
+* Lift your finger completely for ~1–1.5s between scans (15–17 touches total).
