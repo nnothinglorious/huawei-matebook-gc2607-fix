@@ -11,7 +11,7 @@ apt update && apt install -y build-essential git dkms linux-headers-$(uname -r) 
   doctest-dev libsystemd-dev systemd-dev libudev-dev fprintd libpam-fprintd
 
 WORK_DIR="/tmp/gxfpmoc-build"
-rm -rf "$WORK_DIR" && git clone --depth 1 https://github.com/nnothinglorious/huawei-matebook-gc2607-fix/"$WORK_DIR"
+rm -rf "$WORK_DIR" && git clone --depth 1 https://github.com/nnothinglorious/huawei-matebook-gc2607-fix"$WORK_DIR"
 cd "$WORK_DIR"
 
 dkms remove -m gxfp -v 0.1.0 --all 2>/dev/null || true
