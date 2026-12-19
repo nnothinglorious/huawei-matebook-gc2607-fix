@@ -22,3 +22,14 @@ sudo reboot
 
 ## Credits
 - Original GC2607 V4L2 sensor driver: [sammy2142/gc2607-v4l2-driver](https://github.com)
+
+## Fingerprint Sensor (Goodix GXFP5130)
+
+Automated DKMS kernel module, TLS-PSK provisioning, and patched `libfprint` (SIGFM) setup:
+
+    sudo ./install-fingerprint.sh
+    fprintd-enroll
+    sudo pam-auth-update
+
+* **Uninstall:** `sudo ./uninstall-fingerprint.sh`
+* **Credits:** [Void755/gxfpmoc](https://github.com)
